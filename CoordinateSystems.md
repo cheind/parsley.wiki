@@ -13,7 +13,7 @@ Parsley uses [right-handed](http://en.wikipedia.org/wiki/Right-handed_coordinate
 # Image Coordinate System #
 The image coordinate system is a two-dimensional coordinate system. The units are in pixels. The origin is in the top-left corner, positive x-axis points to the right and the positive y-axis points downward.
 
-![http://parsley.googlecode.com/svn/trunk/doc/frames/ImageCS.png](http://parsley.googlecode.com/svn/trunk/doc/frames/ImageCS.png)
+![https://github.com/cheind/parsley/raw/master/doc/frames/ImageCS.png](https://github.com/cheind/parsley/raw/master/doc/frames/ImageCS.png)
 
 When accessing images in _System.Drawing_|_Emgu_ using the `[]` operator, the access pattern is `[row,column]` which corresponds to coordinates `[y,x]` in the image coordinate system.
 
